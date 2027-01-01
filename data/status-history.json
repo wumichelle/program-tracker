@@ -3,12 +3,12 @@
     "company": "Jane Street",
     "program": "WiSE",
     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/wise/",
-    "checked_at": "2026-12-31T18:54:24.331842+00:00",
+    "checked_at": "2027-01-01T18:57:20.335306+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
-    "status_text": "No clear application signal",
+    "changed": true,
+    "status_text": "Page changed since last check",
     "deadline_text": "",
     "ny_deadline_text": "",
     "latest_match": "finance, only an interest in seeing what a career at Jane Street might look like. Please apply only to the location nearest you. Jane Street will cover travel to and from the program, meals, housing, and a variety of social events, plus a set daily amount for other program-related expenses. We recognize that WiSE has",
@@ -17,17 +17,17 @@
       "N ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING Join Jane Street Programs and events WiSE Share this Program STEM concepts sit at the center of our business, and the systems we build play an essential role in everything we do. I really liked ... the range of different ideas we explored ... probability, logic, fina"
     ],
     "error": "",
-    "content_hash": "5b3e209bc19143d3cdd2179298475197b55254902964d51fe3967bb6305ac704"
+    "content_hash": "016ef550b05f61f0546e98f662f830423eaed737aff410286306f89426d43e26"
   },
   "https://www.janestreet.com/join-jane-street/programs-and-events/insight/": {
     "company": "Jane Street",
     "program": "INSIGHT",
     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/",
-    "checked_at": "2026-12-31T18:54:29.890144+00:00",
+    "checked_at": "2027-01-01T18:57:26.719679+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
+    "changed": true,
     "status_text": "Deadline signal found",
     "deadline_text": "The deadline to apply is Sunday, January 3rd, 2027 at 11:59pm GMT",
     "ny_deadline_text": "",
@@ -40,17 +40,17 @@
       "N ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING Join Jane Street Programs and events INSIGHT Share this Program Our INSIGHT program is part of our commitment to give as many people as possible the chance to learn more about what we do. In this multi-day program, we invite women, transgender, and/or gender-expansiv"
     ],
     "error": "",
-    "content_hash": "5ba43c01bfe34ad5c6ef73e4a0adf04212aec4e91b80f5acd5bbcd5dc1fb7f70"
+    "content_hash": "a798dc62f00596803a854b15d35edeb5c1d573ce790d5431cefbaa9718ab5bc2"
   },
   "https://www.janestreet.com/join-jane-street/programs-and-events/fttp/": {
     "company": "Jane Street",
     "program": "FTTP",
     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/fttp/",
-    "checked_at": "2026-12-31T18:54:35.916960+00:00",
+    "checked_at": "2027-01-01T18:57:33.001134+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
+    "changed": true,
     "status_text": "Deadline signal found",
     "deadline_text": "The deadline to apply is Sunday, January 3rd, 2027 at 11:59pm GMT",
     "ny_deadline_text": "",
@@ -67,13 +67,13 @@
       "N ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING Join Jane Street Programs and events FTTP Share this Program Over the course of a few days, a select group of first-year undergraduates will learn more about Jane Street’s innovative trading and technology models through a series of classes and a team-based mock trad"
     ],
     "error": "",
-    "content_hash": "0782f5e1e1c108fe598783c06c088cf0469e5e53802a95b0021da5f323f80b2c"
+    "content_hash": "4833b39a085ea074b8a493208f84556b671edd2344cc1043bf96a28e41df0a7c"
   },
   "https://www.janestreet.com/join-jane-street/programs-and-events/": {
     "company": "Jane Street",
     "program": "QTC",
     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
-    "checked_at": "2026-12-31T18:54:41.926394+00:00",
+    "checked_at": "2027-01-01T18:57:39.263520+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -91,13 +91,13 @@
       "27, at 11:59pm ET. If you have any questions, please reach out to academy@janestreet.com. Apply to AMP 2027 WHO AMP is for 2027 high school graduates who are interested in math and computer science, and have experienced barriers to accessing advanced STEM educational opportunities. Applicants must be authorized to work"
     ],
     "error": "",
-    "content_hash": "6eb2b21b982a76908416d828b5b8ed1df013b7f3b19ce7ffba87186fcc249d18"
+    "content_hash": "eddd14c387ced5306657afe10dc31656f08fec79e1c144f95af81881a171b3a6"
   },
   "https://www.janestreet.com/join-jane-street/programs-and-events/jsip/": {
     "company": "Jane Street",
     "program": "JSIP",
     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/jsip/",
-    "checked_at": "2026-12-31T18:54:48.262115+00:00",
+    "checked_at": "2027-01-01T18:57:46.061869+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -115,13 +115,13 @@
       "27, at 11:59pm ET. If you have any questions, please reach out to academy@janestreet.com. Apply to AMP 2027 WHO AMP is for 2027 high school graduates who are interested in math and computer science, and have experienced barriers to accessing advanced STEM educational opportunities. Applicants must be authorized to work"
     ],
     "error": "",
-    "content_hash": "6eb2b21b982a76908416d828b5b8ed1df013b7f3b19ce7ffba87186fcc249d18"
+    "content_hash": "eddd14c387ced5306657afe10dc31656f08fec79e1c144f95af81881a171b3a6"
   },
   "https://www.janestreet.com/join-jane-street/programs-and-events/amp/": {
     "company": "Jane Street",
     "program": "AMP",
     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/amp/",
-    "checked_at": "2026-12-31T18:54:56.281417+00:00",
+    "checked_at": "2027-01-01T18:57:52.804961+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -140,13 +140,13 @@
       "27, at 11:59pm ET. If you have any questions, please reach out to academy@janestreet.com. Apply to AMP 2027 WHO AMP is for 2027 high school graduates who are interested in math and computer science, and have experienced barriers to accessing advanced STEM educational opportunities. Applicants must be authorized to work"
     ],
     "error": "",
-    "content_hash": "3f826eb3aee4d84f76656b3ff3ff4aaeeacc76453a9cb1702398ba1d5ebdbb43"
+    "content_hash": "7a213dae670363d63c719f83113b195656d025dfea1756805a884fedd6c4c86e"
   },
   "https://www.citadel.com/careers/programs-and-events/terminal/apply-for-the-high-school-terminal/": {
     "company": "Citadel / Citadel Securities",
     "program": "High School Terminal",
     "url": "https://www.citadel.com/careers/programs-and-events/terminal/apply-for-the-high-school-terminal/",
-    "checked_at": "2026-12-31T18:55:02.305868+00:00",
+    "checked_at": "2027-01-01T18:57:59.281970+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -163,7 +163,7 @@
     "company": "Citadel",
     "program": "Discover Citadel",
     "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
-    "checked_at": "2026-12-31T18:56:13.826337+00:00",
+    "checked_at": "2027-01-01T18:59:10.702809+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -180,7 +180,7 @@
     "company": "Citadel Securities",
     "program": "Discover Citadel Securities",
     "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/",
-    "checked_at": "2026-12-31T18:57:25.315407+00:00",
+    "checked_at": "2027-01-01T19:00:22.133845+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -197,7 +197,7 @@
     "company": "Citadel Securities",
     "program": "Ignite Women's Trading Program",
     "url": "https://www.citadelsecurities.com/careers/programs-and-events/ignite-womens-trading-program/",
-    "checked_at": "2026-12-31T18:58:36.800532+00:00",
+    "checked_at": "2027-01-01T19:01:33.562446+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -214,7 +214,7 @@
     "company": "Citadel / Citadel Securities",
     "program": "Terminal",
     "url": "https://www.citadel.com/careers/programs-and-events/terminal/",
-    "checked_at": "2026-12-31T18:59:48.313579+00:00",
+    "checked_at": "2027-01-01T19:02:44.970060+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -231,7 +231,7 @@
     "company": "Citadel / Citadel Securities",
     "program": "Datathon",
     "url": "https://www.citadelsecurities.com/careers/programs-and-events/datathons/",
-    "checked_at": "2026-12-31T19:00:59.778100+00:00",
+    "checked_at": "2027-01-01T19:03:56.358624+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -248,7 +248,7 @@
     "company": "Citadel / Citadel Securities",
     "program": "Trading Invitational",
     "url": "https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/",
-    "checked_at": "2026-12-31T19:02:11.323307+00:00",
+    "checked_at": "2027-01-01T19:05:07.801224+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -265,7 +265,7 @@
     "company": "Bloomberg",
     "program": "Student Events and Programs",
     "url": "https://www.bloomberg.com/company/?page_id=37127",
-    "checked_at": "2026-12-31T19:03:22.854585+00:00",
+    "checked_at": "2027-01-01T19:06:19.293884+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -276,13 +276,13 @@
     "latest_match": "",
     "signals": [],
     "error": "",
-    "content_hash": "cdfa800c1ad70bf6db83751ea43e71c3acab745b7c320aedba9c3da34d60ff3e"
+    "content_hash": "06516fc6ab628544ed362e7cb84a9cf30fbfb850b9916b453a69aaa8e080f32e"
   },
   "https://www.bloomberg.com/professional/insights/trading/bloomberg-global-trading-challenge/": {
     "company": "Bloomberg",
     "program": "Global Trading Challenge",
     "url": "https://www.bloomberg.com/professional/insights/trading/bloomberg-global-trading-challenge/",
-    "checked_at": "2026-12-31T19:03:29.876263+00:00",
+    "checked_at": "2027-01-01T19:06:26.113245+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -293,13 +293,13 @@
     "latest_match": "",
     "signals": [],
     "error": "",
-    "content_hash": "ec9133f432d287eceb88752c794368f7479ea05094f2c14812824da451084bdd"
+    "content_hash": "d3c5d4fae6a8080ac648c6db439fd8ba82882344086a05db2775c9b86d6a783c"
   },
   "https://optiver.com/recruitment-events/insight-days-women-in-tech-trading/": {
     "company": "Optiver",
     "program": "Insight Days: Women in Tech & Trading",
     "url": "https://optiver.com/recruitment-events/insight-days-women-in-tech-trading/",
-    "checked_at": "2026-12-31T19:03:36.931556+00:00",
+    "checked_at": "2027-01-01T19:06:32.922134+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -319,11 +319,11 @@
     "company": "Two Sigma",
     "program": "New Seekers Summit",
     "url": "https://www.twosigma.com/careers/internships/",
-    "checked_at": "2026-12-31T19:03:45.815506+00:00",
+    "checked_at": "2027-01-01T19:06:41.723842+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
+    "changed": true,
     "status_text": "Application signal found",
     "deadline_text": "",
     "ny_deadline_text": "",
@@ -332,20 +332,20 @@
       "Apply Now Types of Internships Why Intern with Two Sigma Learn from our Interns Intern Projects Frequently Asked Questions Internships in quant research and software engineering Every summe",
       "Apply Now \"I appreciate how interconnected the modeling and engineering teams are, and how much access we have to all of the frontier models, technology, and resources -- and how easy it is",
       "New York headquarters, located in the vibrant SoHo neighborhood",
-      "New York, NY 10013 Contact Us Socials Instagram LinkedIn YouTube North America New York Houston Chicago Palm Beach Gardens Europe London Asia-Pacific Tokyo Hong Kong Shanghai © 2026 Two Sigma Investments, LP",
+      "New York, NY 10013 Contact Us Socials Instagram LinkedIn YouTube North America New York Houston Chicago Palm Beach Gardens Europe London Asia-Pacific Tokyo Hong Kong Shanghai © 2027 Two Sigma Investments, LP",
       "NYC Build professional skills that open doors",
       "doctorate). More specific details about technical qualifications can be found in the job application. Do I need a finance background to intern at Two Sigma? It’s nice to have, but more than half of Two Sigma’s employees come from outside the finance industry. If you’ve got the quantitative skills and a passion for the",
       "upport. What are the perks and benefits I’ll get as an intern? You'll be interning at our New York headquarters, located in the vibrant SoHo neighborhood. Our NY office features onsite fitness centers with group classes and laundry service, fully stocked kitchens (with complimentary lunch a few times a month), game roo",
       "velop your skills Access expert mentors Connect with senior leaders Live the adventure in NYC Build professional skills that open doors. Your internship includes workshops that further develop your technical, public speaking and writing skills, sharpening your edge and preparing you for what’s next in your career. Lear"
     ],
     "error": "",
-    "content_hash": "43052ae805b9f79cdd658e1ecfbadcf1b1d96135d600d990858e0f3b8acebec4"
+    "content_hash": "b9c445b4d3bd5e06782e76bddee2cfcd8d3555a4c9685d78ea08e41e7b305c83"
   },
   "https://www.hudsonrivertrading.com/student-opportunities/": {
     "company": "HRT",
     "program": "Women in Trading & Technology Internship",
     "url": "https://www.hudsonrivertrading.com/student-opportunities/",
-    "checked_at": "2026-12-31T19:05:04.969137+00:00",
+    "checked_at": "2027-01-01T19:08:00.150576+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -362,7 +362,7 @@
     "company": "SIG",
     "program": "Discovery Programs",
     "url": "https://careers.sig.com/discovery-programs/jobs",
-    "checked_at": "2026-12-31T19:06:16.502856+00:00",
+    "checked_at": "2027-01-01T19:09:11.538225+00:00",
     "ok": false,
     "http_status": null,
     "method": "",
@@ -372,14 +372,14 @@
     "ny_deadline_text": "",
     "latest_match": "New York Discovery Program 2027 PhD Discovery Summit (On-Site) Discovery Program Dublin Discovery Program 2027 Items per page 10 1 – 10 of 16 What We Do Who We Are Careers Blog Copyright © 2026 Susquehanna",
     "signals": [],
-    "error": "Playwright failed: Page.goto: Timeout 70000ms exceeded.\nCall log:\n  - navigating to \"https://careers.sig.com/discovery-programs/jobs\", waiting until \"networkidle\"\n; requests fallback failed: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /discovery-programs/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f9e1c788b10>, 'Connection to careers.sig.com timed out. (connect timeout=30)'))",
+    "error": "Playwright failed: Page.goto: Timeout 70000ms exceeded.\nCall log:\n  - navigating to \"https://careers.sig.com/discovery-programs/jobs\", waiting until \"networkidle\"\n; requests fallback failed: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /discovery-programs/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f215bc7db50>, 'Connection to careers.sig.com timed out. (connect timeout=30)'))",
     "content_hash": "734839d9126b0eba047e77519519fb5eefddfb07a4858679d489a99df6c24735"
   },
   "https://www.imc.com/us/careers/students/": {
     "company": "IMC",
     "program": "Women in Trading & Technology / Student Programs",
     "url": "https://www.imc.com/us/careers/students/",
-    "checked_at": "2026-12-31T19:08:58.067147+00:00",
+    "checked_at": "2027-01-01T19:11:53.056164+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -398,7 +398,7 @@
     "company": "D. E. Shaw",
     "program": "Internships / Fellowships / Early Talent",
     "url": "https://www.deshaw.com/careers/internships",
-    "checked_at": "2026-12-31T19:09:07.298131+00:00",
+    "checked_at": "2027-01-01T19:12:02.007637+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -426,11 +426,11 @@
     "company": "DRW",
     "program": "University Programs",
     "url": "https://www.drw.com/work-at-drw/university/",
-    "checked_at": "2026-12-31T19:09:15.051051+00:00",
+    "checked_at": "2027-01-01T19:12:09.132114+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
+    "changed": true,
     "status_text": "Application signal found",
     "deadline_text": "",
     "ny_deadline_text": "",
@@ -440,13 +440,13 @@
       "Open menu MENU Open Region Selection Kickstart your career at DRW. Discover the worlds of trading and technology by innovating in the markets while learning from your peers and experts in the field. Apply now → Interns New Graduates Meet us on Campus. Upcoming events Who we are Work at DRW Access Our Liquidity Communit"
     ],
     "error": "",
-    "content_hash": "5717a03bdd7fdd0ff93c8661f732ac86de2e9bd75513c59aeb0e4ebe3a1f3df6"
+    "content_hash": "664b20f3371a2bfbcf047e3c6fbbd9a3d7c83cd163de545979044a5fb342bb5f"
   },
   "https://careers.point72.com/": {
     "company": "Point72",
     "program": "Academy / Spring Sessions",
     "url": "https://careers.point72.com/",
-    "checked_at": "2026-12-31T19:09:21.161729+00:00",
+    "checked_at": "2027-01-01T19:12:15.161057+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
@@ -471,26 +471,26 @@
     "company": "Akuna Capital",
     "program": "Options 101 / Options 201 / Campus Programs",
     "url": "https://akunacapital.com/careers/",
-    "checked_at": "2026-12-31T19:09:28.299422+00:00",
+    "checked_at": "2027-01-01T19:12:22.270474+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
-    "status_text": "No clear application signal",
+    "changed": true,
+    "status_text": "Page changed since last check",
     "deadline_text": "",
     "ny_deadline_text": "",
-    "latest_match": "Operations OMM Explained Work With Us Experienced Early Careers Internships Life at Akuna Options 101 Talent Community All Rights Reserved © 2011-2026 Akuna Technologies LLC - Terms and Conditions - Privacy Policy - Fraud & Scam Alerts - Cookie Preferences Media Inquiries",
+    "latest_match": "Operations OMM Explained Work With Us Experienced Early Careers Internships Life at Akuna Options 101 Talent Community All Rights Reserved © 2011-2027 Akuna Technologies LLC - Terms and Conditions - Privacy Policy - Fraud & Scam Alerts - Cookie Preferences Media Inquiries",
     "signals": [
-      "Operations OMM Explained Work With Us Experienced Early Careers Internships Life at Akuna Options 101 Talent Community All Rights Reserved © 2011-2026 Akuna Technologies LLC - Terms and Conditions - Privacy Policy - Fraud & Scam Alerts - Cookie Preferences Media Inquiries"
+      "Operations OMM Explained Work With Us Experienced Early Careers Internships Life at Akuna Options 101 Talent Community All Rights Reserved © 2011-2027 Akuna Technologies LLC - Terms and Conditions - Privacy Policy - Fraud & Scam Alerts - Cookie Preferences Media Inquiries"
     ],
     "error": "",
-    "content_hash": "5f316d2312e551b090d068af5618ec7a812102d432539eae43b56fa5053c11ca"
+    "content_hash": "8f3b9ce4e3b65b6311f29feea6db4e2814e176f930b25a9d18b8cb129b1bebc2"
   },
   "https://www.gresearch.com/women-in-quant-finance/": {
     "company": "G-Research",
     "program": "Women in Quant Finance / Student Programs",
     "url": "https://www.gresearch.com/women-in-quant-finance/",
-    "checked_at": "2026-12-31T19:09:33.086966+00:00",
+    "checked_at": "2027-01-01T19:12:26.928047+00:00",
     "ok": true,
     "http_status": null,
     "method": "requests_fallback",
@@ -507,17 +507,17 @@
       "ity, building world-class tools that benefit our research and the wider world. Learn more Students & graduates Graduates Summer Research Programme Engineering internships Machine Learning College NextGen About us About us Our commitment Our community G-Research Vector News Events GRiddles Careers Vacancies Life at G-Re"
     ],
     "error": "Browser fallback note: Page.goto: Timeout 70000ms exceeded.\nCall log:\n  - navigating to \"https://www.gresearch.com/women-in-quant-finance/\", waiting until \"networkidle\"\n",
-    "content_hash": "1594ba734c74372a4af83578dc2332754af7619bcb60610cc83d0b606a2339c1"
+    "content_hash": "e2e0ca3abe9923a0e75cc2c880ee53587c02d5023e95cfa290f004d6beb64a9a"
   },
   "https://www.girlswhoinvest.org/apply-faq": {
     "company": "Girls Who Invest",
     "program": "Summer Intensive / Online Intensive",
     "url": "https://www.girlswhoinvest.org/apply-faq",
-    "checked_at": "2026-12-31T19:10:46.326042+00:00",
+    "checked_at": "2027-01-01T19:13:40.298714+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
+    "changed": true,
     "status_text": "Deadline signal found",
     "deadline_text": "ement A one-minute pre-recorded video (instructions within application) Supplementary Documents (may be submitted after deadline) Sophomore applicants: Complete college transcript* First-Year applicants: Complete high school transcript* (grades 9–12 or equivalent coursework) Two feedback forms from applicant-designated references (Internship Track applicants only) *Unofficial transcrip",
     "ny_deadline_text": "",
@@ -533,18 +533,18 @@
       "t skills to position Scholars for successful careers in investment management and beyond. Sophomore applicants can opt into consideration for our Internship Track to become eligible candidates for paid internships at GWI Partner firms. All Scholars participating in GWI’s Internship Track complete a carefully curated cu"
     ],
     "error": "",
-    "content_hash": "d4798d114ca0df67384ce66a6765452fc51f60ce98fe1a497cd64e77ae4ce723"
+    "content_hash": "0625ea0833a6ad6988c149b18a029841778afec32d0b4d1ad0c4e376ceaf2482"
   },
   "https://rewritingthecode.org/students/": {
     "company": "Rewriting the Code",
     "program": "Student Membership / Events",
     "url": "https://rewritingthecode.org/students/",
-    "checked_at": "2026-12-31T19:10:53.861402+00:00",
+    "checked_at": "2027-01-01T19:13:48.055297+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
-    "changed": false,
-    "status_text": "No clear application signal",
+    "changed": true,
+    "status_text": "Page changed since last check",
     "deadline_text": "",
     "ny_deadline_text": "",
     "latest_match": "Community Early Career Community Affinity Groups Member Stories Join Us Programs Overview Events calendar Virtual Career Summit UK&I Career Summit Unite & Ignite Summit Partner with us Corporate Partners Corporate Social Responsibility Philanthropic Giving Rewrite AI Volunteer Case Studies Donate About About RTC Our Pa",
@@ -555,13 +555,13 @@
       "ard Navigation Press enter for Accessibility menu Become a member Student Community Early Career Community Affinity Groups Member Stories Join Us Programs Overview Events calendar Virtual Career Summit UK&I Career Summit Unite & Ignite Summit Partner with us Corporate Partners Corporate Social Responsibility Philanthro"
     ],
     "error": "",
-    "content_hash": "ba298b5871512e15cf5c679d34b3daae8a72e88996919a43b5270e3225228b88"
+    "content_hash": "b21e401ac7966cf8c67a83c085547bbf2067920c6142f60e3bc394b2ebcd5adf"
   },
   "https://ritc.rotman.utoronto.ca/": {
     "company": "Rotman / University Trading Competitions",
     "program": "Rotman International Trading Competition and similar competitions",
     "url": "https://ritc.rotman.utoronto.ca/",
-    "checked_at": "2026-12-31T19:11:01.506962+00:00",
+    "checked_at": "2027-01-01T19:13:55.864804+00:00",
     "ok": true,
     "http_status": null,
     "method": "playwright",
